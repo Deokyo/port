@@ -669,6 +669,39 @@
   "Comparativo das seis páginas de serviços antes e depois da reformulação de agosto de 2026.": "A comparison of the six service pages before and after the August 2026 redesign.",
   "Ver o que mudou e como calculei": "See what changed and how I calculated it"
 });
+  Object.assign(english, {
+  "Projetos para clientes": "Client projects",
+  "Sites e páginas de clientes independentes": "Sites and pages for independent clients",
+  "1 projeto": "1 project",
+  "Cliente independente · Protótipo": "Independent client · Prototype",
+  "Leituras de tarot": "Tarot readings",
+  "Explorar o case Leituras de tarot": "Explore the Tarot readings case study",
+  "Topo do site de leituras de tarot, com o leque de cartas e a chamada para os pacotes": "Top of the tarot reading site, with the fan of cards and the call to the reading packages",
+  "Site de leituras de tarot e baralho cigano, com pacotes, sorteio de cartas com efeito e som por arcano. Ainda não publicado, com textos em revisão pela cliente.": "A site for tarot and Lenormand readings, with reading packages and a card draw with an effect and a sound for each arcana. Not published yet; the client is still reviewing the copy.",
+  "Protótipo, sem publicação": "Prototype, not published",
+  "Animação": "Animation",
+  "Estudos de landing page": "Landing page studies",
+  "Duas demos fictícias feitas com um kit próprio de landing pages, com movimento, WebGL, shader e vitrine de componentes.": "Two fictional demos built with my own landing page kit, with motion, WebGL, a shader and a component showcase.",
+  "Demos fictícias · Em revisão": "Fictional demos · In review",
+  "Ver os estudos": "See the studies",
+  "Estudos de landing page | Diogo Mussi": "Landing page studies | Diogo Mussi",
+  "Estudos de landing page da Deokyo: demos fictícias de um kit próprio, com movimento, WebGL e acessibilidade.": "Deokyo's landing page studies: fictional demos built with my own kit, with motion, WebGL and accessibility.",
+  "Laboratório pessoal / Landing pages": "Personal lab / Landing pages",
+  "Demos fictícias feitas com um kit próprio de landing pages: movimento com cuidado, fontes com licença aberta, WebGL com alternativa e vitrine de componentes.": "Fictional demos built with my own landing page kit: careful motion, openly licensed fonts, WebGL with a fallback and a component showcase.",
+  "Resumo dos estudos": "Studies overview",
+  "Natureza": "Nature",
+  "Demos fictícias, sem dados reais": "Fictional demos, no real data",
+  "Base": "Foundation",
+  "Kit próprio em HTML, CSS e JavaScript puro": "My own kit in plain HTML, CSS and JavaScript",
+  "Em revisão": "In review",
+  "Demos de landing page": "Landing page demos",
+  "Clique em qualquer demo para visualizá-la.": "Click any demo to view it.",
+  "Estudos": "Studies",
+  "Bicicletaria fictícia com conversa simulada que toca som, roda em WebGL e tem movimento com cuidado para quem pede menos animação.": "A fictional bike shop with a simulated chat that plays sound, a WebGL wheel and motion that respects visitors who ask for less animation.",
+  "Arcade fictício com cena em shader, ficha que soma créditos, placar que rola e vitrine de máquinas em pixel art.": "A fictional arcade with a shader scene, a token that adds credits, a scrolling scoreboard and a pixel art machine showcase.",
+  "Laboratório pessoal": "Personal lab",
+  "Os projetos das landing pages Locatelli: produção, teste A/B, demos e experimento, com origem e status documentados.": "The Locatelli landing page projects: production, A/B test, demos and an experiment, with documented origin and status."
+});
   const sourceText = new WeakMap();
   const sourceAttributes = new WeakMap();
   const key = 'deokyo-portfolio-language';

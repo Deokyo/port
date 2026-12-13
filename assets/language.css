@@ -20,19 +20,17 @@
   .language-switch button { min-width:34px; padding-inline:6px; }
   .portfolio-home .site-header { padding-bottom:6px; }
 }
-@media(max-width:380px) {
-  .portfolio-home .site-nav { display:grid; grid-template-columns:auto auto; column-gap:16px; row-gap:0; }
-  .portfolio-home { --header-height:136px; scroll-padding-top:160px; }
-  #deokyo-radio .ds-player[data-collapsed="false"] { top:calc(100% + 74px); }
-}
 
-/* Five navigation links keep a predictable two-column layout on small screens. */
+/* On phones the five links share one row that scrolls sideways, so the header stays short. */
 @media(max-width:1180px) {
   html { scroll-padding-top:144px; }
 }
 @media(max-width:620px) {
-  html { scroll-padding-top:200px; }
-  .portfolio-home { --header-height:176px; scroll-padding-top:200px; }
-  .portfolio-home .site-nav { display:grid; grid-template-columns:max-content max-content; column-gap:16px; row-gap:0; }
-  #deokyo-radio .ds-player[data-collapsed="false"] { top:calc(100% + 112px); }
+  html { scroll-padding-top:136px; }
+  .portfolio-home { --header-height:116px; scroll-padding-top:136px; }
+  .header-tools { flex-wrap:nowrap; }
+  .portfolio-home .site-nav { display:flex; flex:1; min-width:0; flex-wrap:nowrap; justify-content:flex-start; gap:16px; overflow-x:auto; overscroll-behavior-x:contain; scrollbar-width:none; -webkit-mask-image:linear-gradient(90deg,#000 85%,transparent); mask-image:linear-gradient(90deg,#000 85%,transparent); padding-right:16px; }
+  .portfolio-home .site-nav::-webkit-scrollbar { display:none; }
+  .portfolio-home .site-nav a { flex:0 0 auto; white-space:nowrap; min-height:44px; }
+  #deokyo-radio .ds-player[data-collapsed="false"] { top:calc(100% + 58px); }
 }

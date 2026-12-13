@@ -191,6 +191,6 @@
   });
   document.addEventListener('portfolio:languagechange', render);
   root.hidden = false;
+  // The page opens silent: music starts only when the visitor presses Play.
   render();
-  play();
 })();

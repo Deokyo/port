@@ -610,6 +610,23 @@
   "Formulário logo depois da abertura da página.": "Form immediately after the page’s opening section.",
   "Explorar a página (abre em nova aba)": "Explore the page (opens in a new tab)"
 };
+  // Tarot readings case (Moontiger client).
+  Object.assign(english, {
+  "Leituras de tarot (protótipo) | Case de Diogo Mussi": "Tarot readings (prototype) | Case study by Diogo Mussi",
+  "Leituras de tarot (protótipo)": "Tarot readings (prototype)",
+  "Leituras de tarot": "Tarot readings",
+  "Protótipo para cliente": "Client prototype",
+  "Site de leituras de tarot e baralho cigano, com pacotes, sorteio de cartas com efeito e som por arcano.": "A site for tarot and Lenormand readings, with reading packages and a card draw with an effect and a sound for each arcana.",
+  "Página única, responsiva": "Single responsive page",
+  "Protótipo, não publicado": "Prototype, not published",
+  "Prévia da página: Leituras de tarot": "Page preview: Tarot readings",
+  "A cliente atende por leituras de tarot e baralho cigano e precisava de um site para apresentar o trabalho com clareza, sem prometer resultados, e para levar cada pessoa ao WhatsApp com o pacote certo.": "The client offers tarot and Lenormand readings and needed a site that presents the readings clearly, without promising outcomes, and takes each person to WhatsApp with the right package.",
+  "Estruturei a página, escrevi a copy em primeira pessoa e desenvolvi o sorteio de cartas, com 22 arcanos desenhados em SVG, um efeito e um som por carta. Também montei os pacotes com preço por unidade e uma suíte de testes automatizados.": "I structured the page, wrote the copy in the first person and built the card draw, with 22 arcana drawn in SVG and an effect and a sound for each card. I also set up the packages with per-reading pricing and an automated test suite.",
+  "A carta sorteada mostra só uma frase, e a leitura completa fica nos pacotes. O botão de pedido leva o nome da carta para a mensagem. O som começa desligado e é ligado por um botão. Com movimento reduzido, a carta aparece direto, sem animação.": "The drawn card shows a single sentence, and the full reading is part of the packages. The order button carries the card's name into the message. Sound starts off and is turned on with a button. With reduced motion, the card appears straight away, without animation.",
+  "Esta prévia é uma cópia sanitizada: os contatos de WhatsApp e Instagram estão desativados. Os textos e preços ainda estão em revisão com a cliente, e não há métricas, porque o site não foi publicado.": "This preview is a sanitized copy: the WhatsApp and Instagram contacts are disabled. The copy and prices are still under review with the client, and there are no metrics because the site has not been published.",
+  "Voltar": "Back",
+  "Todos os trabalhos": "All work"
+});
   Object.assign(english, {
   "04 / Resultados": "04 / Results",
   "Mais contexto": "More context",

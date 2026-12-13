@@ -663,6 +663,12 @@
   "Refiz a copy, o hero e a apresentação dos serviços para deixar mais claro para quem era a oferta. Também deixei o formulário mais criterioso, pedindo informações sobre a necessidade da empresa. O foco foi reduzir preenchimentos por curiosidade ou fora do público-alvo.": "I revised the copy, hero and service presentation to clarify who the offer was for. I also made the form more selective by asking about the company’s needs. The aim was to reduce submissions made out of curiosity or from people outside the intended audience.",
   "Uma jornada com mais filtros pode ter menos preenchimentos por visitante. Neste comparativo, a proporção passou de 0,45% para 0,16%, uma queda de 64,4%, apesar do aumento da média diária de envios.": "A journey with more filtering can have fewer submissions per visitor. In this comparison, the ratio went from 0.45% to 0.16%, a decline of 64.4%, despite the increase in average daily submissions."
 });
+  Object.assign(english, {
+  "Resultado em destaque": "Featured result",
+  "Landing pages de serviços da Locatelli Group": "Locatelli Group service landing pages",
+  "Comparativo das seis páginas de serviços antes e depois da reformulação de agosto de 2026.": "A comparison of the six service pages before and after the August 2026 redesign.",
+  "Ver o que mudou e como calculei": "See what changed and how I calculated it"
+});
   const sourceText = new WeakMap();
   const sourceAttributes = new WeakMap();
   const key = 'deokyo-portfolio-language';

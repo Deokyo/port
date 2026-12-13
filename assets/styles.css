@@ -427,3 +427,15 @@ p { margin-top: 0; }
   .lp-results-method > summary { padding: 20px; gap: 16px; }
   .lp-results-method-body { padding: 24px 20px; gap: 28px; }
 }
+
+/* Home: approved LP result surfaced right below the hero. */
+.home-results { width: min(1280px, calc(100% - 48px)); margin: 24px auto 0; display: grid; grid-template-columns: 1.1fr 1fr; gap: 32px; align-items: center; padding: clamp(20px, 3vw, 32px); border: 1px solid var(--line); background: var(--panel); }
+.home-results h2 { margin: 0 0 12px; font-size: clamp(24px, 2.6vw, 34px); line-height: 1.15; }
+.home-results-copy > p:not(.eyebrow) { margin: 0 0 16px; color: var(--muted); max-width: 48ch; }
+.home-results-metrics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.home-result { display: flex; flex-direction: column; gap: 8px; margin: 0; padding: 18px; border: 1px solid var(--line); }
+.home-result-value { color: var(--accent); font-size: clamp(40px, 4.4vw, 60px); font-weight: 800; line-height: 1; letter-spacing: -.05em; font-variant-numeric: lining-nums tabular-nums; }
+.home-result-interest .home-result-value { color: var(--violet); }
+.home-result span { font-size: 15px; line-height: 1.35; }
+@media (max-width: 900px) { .home-results { grid-template-columns: 1fr; gap: 20px; } }
+@media (max-width: 620px) { .home-results { width: calc(100% - 24px); margin-top: 12px; } .home-result { padding: 14px; } }
